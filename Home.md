@@ -1,1 +1,1 @@
-Welcome to the samayoi wiki!
+[開発フロー](https://github.com/yubenheim/samayoi/wiki/%E9%96%8B%E7%99%BA%E3%83%95%E3%83%AD%E3%83%BC)
